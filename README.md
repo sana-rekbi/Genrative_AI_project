@@ -1,5 +1,5 @@
 # mT5 Fine-tuning for XLSum Text Summarization
-
+# Porject realised by SANA REKBI, Celine ZAYNA RAHME, Stephanie OUNANIAN
 This repository contains three comprehensive Jupyter notebooks for fine-tuning mT5 models on the XLSum dataset for text summarization tasks. The implementation supports both **monolingual** and **multilingual** approaches with advanced evaluation metrics.
 
 ##  Repository Contents
