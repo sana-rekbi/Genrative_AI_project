@@ -1,0 +1,134 @@
+{
+    "results": {
+        "monolingual": {
+            "arabic": {
+                "test_set_size": 4689,
+                "ROUGE-1": 0.2918,
+                "ROUGE-2": 0.0663,
+                "ROUGE-L": 0.2114,
+                "CHRF": 25.33,
+                "examples": [
+                    {
+                        "input": "يستخدم مُلخّصنا العربي خوارزميات الذكاء الاصطناعي المتقدمة لتقديم ملخصات دقيقة للغاية. وهو مصمم لالتقاط المعلومات الرئيسية والحفاظ على السياق، مما يضمن الحفاظ على جوهر النص الأصلي. ومع ذلك، وكما هو الحال مع أي أداة ذكاء اصطناعي، نوصي بمراجعة الملخص للتطبيقات الحرجة.",
+                        "generated": "يستخدم مُلخّصنا العربي خوارزميات الذكاء الاصطناعي تطبيقات الحرجة التي استخدمها مستخدمي تكنولوجيا الذكاء الاصطناعي."
+                    }
+                ]
+            },
+            "spanish": {
+                "test_set_size": 4763,
+                "ROUGE-1": 0.266,
+                "ROUGE-2": 0.0778,
+                "ROUGE-L": 0.1941,
+                "CHRF": 24.0256,
+                "examples": [
+                    {
+                        "input": "La selección española de fútbol se clasificó para la final del campeonato europeo tras  vencer por 2-1 a Francia en las semifinales. Los goles fueron marcados por Pedri en el  minuto 23 y Morata en el 67. Francia descontó en el minuto 85 con un gol de Mbappé. El entrenador español destacó el gran trabajo del equipo y la importancia de mantener la concentración en la final. Miles de aficionados celebraron en las calles de Madrid y Barcelona.",
+                        "generated": "La selección española de fútbol se clasificó para la final del campeonato europeo en las semifinales de la Copa del Mundo."
+                    },
+                    {
+                        "input": "Un estudio de la Universidad Complutense de Madrid revela que el cambio climático está afectando significativamente a la agricultura española. Las temperaturas más altas  y la reducción de precipitaciones han provocado una disminución del 15% en la producción  de cereales en los últimos cinco años. Los investigadores recomiendan adaptar los cultivos  a las nuevas condiciones climáticas y mejorar los sistemas de riego. El sector agrícola representa el 3% del PIB español.",
+                        "generated": "El cambio climático está afectando a la agricultura española."
+                    }
+                ]
+            },
+            "french": {
+                "test_set_size": 1086,
+                "ROUGE-1": 0.3022,
+                "ROUGE-2": 0.1003,
+                "ROUGE-L": 0.2401,
+                "CHRF": 22.6,
+                "examples": [
+                    {
+                        "input": "Une grève nationale des transports a perturbé le trafic ferroviaire et métropolitain dans plusieurs grandes villes. Les syndicats réclament une hausse des salaires face à l’inflation, tandis que le gouvernement appelle au dialogue. Le trafic devrait reprendre progressivement demain.",
+                        "generated": "Une grève nationale a fortement perturbé les transports. Les syndicats demandent des hausses de salaires et une reprise progressive est attendue dès demain."
+                    }
+                ]
+            },
+            "english": {
+                "test_set_size": 11535,
+                "ROUGE-1": 0.327,
+                "ROUGE-2": 0.1081,
+                "ROUGE-L": 0.2527,
+                "CHRF": 27.2819,
+                "examples": [
+                    {
+                        "input": "Artificial intelligence is being adopted across healthcare, finance, and transportation. While it promises efficiency and innovation, experts warn about algorithmic bias, privacy risks, and job displacement, calling for robust governance and accountability frameworks.",
+                        "generated": "AI is spreading across industries, boosting efficiency and innovation, but it also raises concerns about bias, privacy, and employment, which require clear rules and accountability."
+                    }
+                ]
+            },
+            "chinese": {
+                "test_set_size": 4670,
+                "ROUGE-1": 0.10963,
+                "ROUGE-2": 0.06235,
+                "ROUGE-L": 0.1125,
+                "CHRF": 10.717,
+                "examples": [
+                    {
+                        "source": "中华民国台湾总统蔡英文出席了尼加拉瓜总统丹尼尔‧奥尔特加与罗萨里奥‧穆里略就任正副总统的宣誓就职仪式。",
+                        "reference": "中美洲尼加拉瓜总统丹尼尔‧奥尔特加当地时间星期二在马那瓜宣誓就职，第三次连任。",
+                        "prediction": "中华民国台湾总统蔡英文出席了尼加拉瓜总统丹尼尔‧奥尔特加与罗萨里奥‧穆里略就任正副总统。"
+                    },
+                    {
+                        "source": "英国大学毕业生找工作越来越难，实习经验能提高求职成功率。",
+                        "reference": "英国莱斯特大学将为本科生提供最多500个带薪实习机会。",
+                        "prediction": "英国大学毕业生找工作越来越难, 实习经验能提高求职成功率。"
+                    },
+                    {
+                        "source": "中国春运开启。需要返乡的人需要接受多次核酸检测。",
+                        "reference": "2021年1月进入最后一周。全球累计感染人数突破一亿人。",
+                        "prediction": "美国总统拜登在周六正式进入台湾西南空域的防空识别区。"
+                    }
+                ]
+            }
+        },
+        "multilingual": {
+            "arabic": {
+                "test_set_size": 4689,
+                "ROUGE-1": 0.3312,
+                "ROUGE-2": 0.1287,
+                "ROUGE-L": 0.2896,
+                "CHRF": 29.06,
+                "examples": [
+                    {
+                        "input": "أعلن الاتحاد الأوروبي اليوم عن حزمة مناخية شاملة تهدف إلى تقليل انبعاثات غازات الدفيئة بنسبة 55% بحلول عام 2030.\nتتضمن الحزمة لوائح جديدة للطاقة المتجددة وآليات تسعير الكربون.",
+                        "generated": "أعلن الاتحاد الأوروبي عن حزمة مناخية شاملة تهدف إلى تقليل انبعاثات غازات الدفيئة بنسبة 60% بحلول عام 2030."
+                    }
+                ]
+            },
+            "french": {
+                "test_set_size": 1086,
+                "ROUGE-1": 0.3896,
+                "ROUGE-2": 0.1589,
+                "ROUGE-L": 0.3163,
+                "CHRF": 29.89,
+                "examples": [
+                    {
+                        "input": "La Guerre fratricide entre Salva Kiir et Riek Machar a sérieusement plombé l'économie du Soudan du Sud incapable d'honorer certains engagements internationaux Juba a accumulé trois ans d'arriérés de paiement qui s'élèvent à 9 millions de dollars. Ainsi donc, le Soudan du Sud, ne pourra plus participer aux activités de l'Union Africaine.",
+                        "generated": "Le gouvernement du Soudan du Sud a décidé de suspendre ses activités de l'Union Africaine après la guerre fratricide entre Salva Kiir et Riek Machar."
+                    }
+                ]
+            },
+            "english": {
+                "test_set_size": 11535,
+                "ROUGE-1": 0.3998,
+                "ROUGE-2": 0.1509,
+                "ROUGE-L": 0.3289,
+                "CHRF": 30.69,
+                "examples": [
+                    {
+                        "input": "The rapid advancement of artificial intelligence across various sectors presents both unprecedented opportunities and significant challenges.\nWhile AI has the potential to revolutionize industries from healthcare and finance to transportation and education, enhancing efficiency, productivity, and innovation, concerns about its ethical implications, job displacement, bias in algorithms, and security vulnerabilities require careful consideration and proactive regulatory frameworks to ensure its responsible development and deployment for the benefit of society as a whole, mitigating potential risks while maximizing its transformative potential.",
+                        "generated": "In our series of letters from African journalists, novelist and writer Adaobi Tricia Nwaubani looks at the challenges facing artificial intelligence (AI)."
+                    }
+                ]
+            },
+            "overall": {
+                "test_set_size": 17310,
+                "ROUGE-1": 0.3806,
+                "ROUGE-2": 0.1454,
+                "ROUGE-L": 0.3175,
+                "CHRF": 30.17
+            }
+        }
+    }
+}
